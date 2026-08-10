@@ -66,7 +66,7 @@ Todo-List/
 ├── vite.config.js
 └── README.md
 
+```
 ## Author
 
 **Abhishek Akkal**
-```
